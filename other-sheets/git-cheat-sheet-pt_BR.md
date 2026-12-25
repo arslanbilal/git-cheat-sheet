@@ -1,5 +1,5 @@
 # Git Cheat Sheet Português (Brasil)
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
 <p align="center">
     <img alt="Git" src="../Img/git-logo.png" height="190" width="455">
@@ -582,7 +582,7 @@ git rebase -i <commit-logo-antes-do-primeiro>
 ```
 
 **Exemplo de configuração para squash:**
-```
+```text
 # Antes
 pick <commit_id>
 pick <commit_id2>
@@ -815,7 +815,6 @@ git flow hotfix finish VERSAO
 
 ---
 
-
 ## 🌍 Outros Idiomas
 
 Esta folha de dicas está disponível em múltiplos idiomas:
@@ -823,17 +822,17 @@ Esta folha de dicas está disponível em múltiplos idiomas:
 | Idioma | Link |
 |--------|------|
 | 🇺🇸 Inglês | [README.md](../README.md) |
-| 🇸🇦 Árabe | [git-cheat-sheet-ar.md](./git-cheat-sheet-ar.md) |
-| 🇧🇩 Bengali | [git-cheat-sheet-bn.md](./git-cheat-sheet-bn.md) |
-| 🇨🇳 Chinês | [git-cheat-sheet-zh.md](./git-cheat-sheet-zh.md) |
-| 🇩🇪 Alemão | [git-cheat-sheet-de.md](./git-cheat-sheet-de.md) |
-| 🇪🇸 Espanhol | [git-cheat-sheet-es.md](./git-cheat-sheet-es.md) |
-| 🇬🇷 Grego | [git-cheat-sheet-el.md](./git-cheat-sheet-el.md) |
-| 🇮🇳 Hindi | [git-cheat-sheet-hi.md](./git-cheat-sheet-hi.md) |
-| 🇰🇷 Coreano | [git-cheat-sheet-ko.md](./git-cheat-sheet-ko.md) |
+| 🇸🇦 Árabe | [git-cheat-sheet-ar.md](git-cheat-sheet-ar.md) |
+| 🇧🇩 Bengali | [git-cheat-sheet-bn.md](git-cheat-sheet-bn.md) |
+| 🇨🇳 Chinês | [git-cheat-sheet-zh.md](git-cheat-sheet-zh.md) |
+| 🇩🇪 Alemão | [git-cheat-sheet-de.md](git-cheat-sheet-de.md) |
+| 🇪🇸 Espanhol | [git-cheat-sheet-es.md](git-cheat-sheet-es.md) |
+| 🇬🇷 Grego | [git-cheat-sheet-el.md](git-cheat-sheet-el.md) |
+| 🇮🇳 Hindi | [git-cheat-sheet-hi.md](git-cheat-sheet-hi.md) |
+| 🇰🇷 Coreano | [git-cheat-sheet-ko.md](git-cheat-sheet-ko.md) |
 | 🇧🇷 Português (Brasil) | **(atual)** |
-| 🇵🇱 Polonês | [git-cheat-sheet-pl.md](./git-cheat-sheet-pl.md) |
-| 🇹🇷 Turco | [git-cheat-sheet-tr.md](./git-cheat-sheet-tr.md) |
+| 🇵🇱 Polonês | [git-cheat-sheet-pl.md](git-cheat-sheet-pl.md) |
+| 🇹🇷 Turco | [git-cheat-sheet-tr.md](git-cheat-sheet-tr.md) |
 
 ---
 

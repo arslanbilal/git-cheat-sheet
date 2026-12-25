@@ -1,5 +1,5 @@
 # Git और Git Flow चीट शीट
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
 <p align="center">
     <img alt="Git" src="../Img/git-logo.png" height="190" width="455">
@@ -18,6 +18,7 @@
 - व्याख्याओं को बेहतर बनाएं
 
 ---
+
 ## 📋 विषय सूची
 
 - [🔧 सेटअप](#-सेटअप)
@@ -581,7 +582,7 @@ git rebase -i <commit-just-before-first>
 ```
 
 **स्क्वॉश कॉन्फ़िगरेशन का उदाहरण:**
-```
+```text
 # पहले
 pick <commit_id>
 pick <commit_id2>
@@ -813,7 +814,6 @@ git flow hotfix finish VERSION
 </p>
 
 ---
-
 
 ## 🌍 अन्य भाषाएं
 

@@ -1,5 +1,5 @@
-# Git and Git Flow Cheat Sheet 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+# Git and Git Flow Cheat Sheet
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
 <p align="center">
     <img alt="Git" src="./Img/git-logo.png" height="190" width="455">
@@ -18,6 +18,7 @@ This comprehensive Git cheat sheet helps you master Git commands without memoriz
 - Improve explanations
 
 ---
+
 ## 📋 Table of Contents
 
 - [🔧 Setup](#-setup)
@@ -581,7 +582,7 @@ git rebase -i <commit-just-before-first>
 ```
 
 **Example squash configuration:**
-```
+```text
 # Before
 pick <commit_id>
 pick <commit_id2>
@@ -809,11 +810,10 @@ git flow hotfix finish VERSION
 ### 🌊 Git Flow Schema
 
 <p align="center">
-    <img alt="Git Flow Schema" src="Img/git-flow-commands-without-flow.png">
+    <img alt="Git Flow Schema" src="./Img/git-flow-commands-without-flow.png">
 </p>
 
 ---
-
 
 ## 🌍 Other Languages
 
@@ -863,4 +863,3 @@ This project is open source and available under the [MIT License](LICENSE).
 <p align="center">
     <b>⭐ Star this repository if you found it helpful!</b>
 </p>
-

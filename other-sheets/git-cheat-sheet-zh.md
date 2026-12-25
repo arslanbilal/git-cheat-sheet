@@ -1,5 +1,5 @@
 # Git Cheat Sheet 中文
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
 <p align="center">
     <img alt="Git" src="../Img/git-logo.png" height="190" width="455">
@@ -582,7 +582,7 @@ git rebase -i <第一个提交之前的提交>
 ```
 
 **压缩配置示例：**
-```
+```text
 # 之前
 pick <提交id>
 pick <提交id2>
@@ -822,16 +822,16 @@ git flow hotfix finish 版本
 | 语言 | 链接 |
 |------|------|
 | 🇺🇸 英语 | [README.md](../README.md) |
-| 🇸🇦 阿拉伯语 | [git-cheat-sheet-ar.md](./git-cheat-sheet-ar.md) |
-| 🇧🇩 孟加拉语 | [git-cheat-sheet-bn.md](./git-cheat-sheet-bn.md) |
-| 🇧🇷 巴西葡萄牙语 | [git-cheat-sheet-pt_BR.md](./git-cheat-sheet-pt_BR.md) |
-| 🇩🇪 德语 | [git-cheat-sheet-de.md](./git-cheat-sheet-de.md) |
-| 🇪🇸 西班牙语 | [git-cheat-sheet-es.md](./git-cheat-sheet-es.md) |
-| 🇬🇷 希腊语 | [git-cheat-sheet-el.md](./git-cheat-sheet-el.md) |
-| 🇮🇳 印地语 | [git-cheat-sheet-hi.md](./git-cheat-sheet-hi.md) |
-| 🇰🇷 韩语 | [git-cheat-sheet-ko.md](./git-cheat-sheet-ko.md) |
-| 🇵🇱 波兰语 | [git-cheat-sheet-pl.md](./git-cheat-sheet-pl.md) |
-| 🇹🇷 土耳其语 | [git-cheat-sheet-tr.md](./git-cheat-sheet-tr.md) |
+| 🇸🇦 阿拉伯语 | [git-cheat-sheet-ar.md](git-cheat-sheet-ar.md) |
+| 🇧🇩 孟加拉语 | [git-cheat-sheet-bn.md](git-cheat-sheet-bn.md) |
+| 🇧🇷 巴西葡萄牙语 | [git-cheat-sheet-pt_BR.md](git-cheat-sheet-pt_BR.md) |
+| 🇩🇪 德语 | [git-cheat-sheet-de.md](git-cheat-sheet-de.md) |
+| 🇪🇸 西班牙语 | [git-cheat-sheet-es.md](git-cheat-sheet-es.md) |
+| 🇬🇷 希腊语 | [git-cheat-sheet-el.md](git-cheat-sheet-el.md) |
+| 🇮🇳 印地语 | [git-cheat-sheet-hi.md](git-cheat-sheet-hi.md) |
+| 🇰🇷 韩语 | [git-cheat-sheet-ko.md](git-cheat-sheet-ko.md) |
+| 🇵🇱 波兰语 | [git-cheat-sheet-pl.md](git-cheat-sheet-pl.md) |
+| 🇹🇷 土耳其语 | [git-cheat-sheet-tr.md](git-cheat-sheet-tr.md) |
 | 🇨🇳 中文 | **(当前)** |
 
 ---

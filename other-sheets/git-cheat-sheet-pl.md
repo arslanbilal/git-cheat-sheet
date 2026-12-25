@@ -1,5 +1,5 @@
-# Ściągawka z Git i Git Flow 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+# Ściągawka z Git i Git Flow
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
 <p align="center">
     <img alt="Git" src="../Img/git-logo.png" height="190" width="455">
@@ -18,6 +18,7 @@ Ta kompleksowa ściągawka z Git pomoże Ci opanować polecenia Git bez konieczn
 - Ulepszać wyjaśnienia
 
 ---
+
 ## 📋 Spis treści
 
 - [🔧 Konfiguracja](#-konfiguracja)
@@ -581,7 +582,7 @@ git rebase -i <commit-just-before-first>
 ```
 
 **Przykładowa konfiguracja squash:**
-```
+```text
 # Przed
 pick <commit_id>
 pick <commit_id2>
@@ -813,7 +814,6 @@ git flow hotfix finish VERSION
 </p>
 
 ---
-
 
 ## 🌍 Inne języki
 
