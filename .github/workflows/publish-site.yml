@@ -1,0 +1,33 @@
+name: Publish website
+
+# The sheets are shown on https://bilalarslan.me/projects/git-cheat-sheet/, which is built from this repository.
+# A change to them on main starts that site's own publish workflow for exactly this commit.
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - other-sheets/**
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: publish-site
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    # Forks have no token and no site to publish.
+    if: github.repository == 'arslanbilal/git-cheat-sheet' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start the website's publish workflow
+        env:
+          GH_TOKEN: ${{ secrets.SITE_PUBLISH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Add the SITE_PUBLISH_TOKEN secret: a fine-grained token with Actions read and write access to arslanbilal/bilalarslan.me."
+            exit 1
+          fi
+          gh workflow run publish-site.yml --repo arslanbilal/bilalarslan.me --ref main -f "sheet_ref=$GITHUB_SHA"
