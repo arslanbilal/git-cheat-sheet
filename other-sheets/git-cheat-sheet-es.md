@@ -299,7 +299,7 @@ git log -p <file>
 
 **Comparar ramas:**
 ```bash
-git log --oneline <origin/master>..<remote/master> --left-right
+git log --oneline <origin/master>...<remote/master> --left-right
 ```
 
 **Mostrar quién cambió qué y cuándo:**
@@ -316,7 +316,7 @@ git reflog show
 
 **Eliminar el log de referencia:**
 ```bash
-git reflog delete
+git reflog delete HEAD@{1}
 ```
 
 ---

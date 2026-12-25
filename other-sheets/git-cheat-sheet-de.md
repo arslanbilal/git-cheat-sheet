@@ -300,7 +300,7 @@ git log -p <datei>
 
 **Branches vergleichen:**
 ```bash
-git log --oneline <origin/master>..<remote/master> --left-right
+git log --oneline <origin/master>...<remote/master> --left-right
 ```
 
 **Anzeigen, wer was wann geändert hat:**
@@ -317,7 +317,7 @@ git reflog show
 
 **Referenz-Log löschen:**
 ```bash
-git reflog delete
+git reflog delete HEAD@{1}
 ```
 
 ---

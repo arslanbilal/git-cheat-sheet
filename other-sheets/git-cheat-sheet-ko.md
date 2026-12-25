@@ -299,7 +299,7 @@ git log -p <file>
 
 **브랜치 비교:**
 ```bash
-git log --oneline <origin/master>..<remote/master> --left-right
+git log --oneline <origin/master>...<remote/master> --left-right
 ```
 
 **누가 언제 무엇을 변경했는지 보기:**
@@ -316,7 +316,7 @@ git reflog show
 
 **참조 로그 삭제:**
 ```bash
-git reflog delete
+git reflog delete HEAD@{1}
 ```
 
 ---

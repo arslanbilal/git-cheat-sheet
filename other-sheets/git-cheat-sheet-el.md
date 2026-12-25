@@ -299,7 +299,7 @@ git log -p <file>
 
 **Σύγκριση κλάδων:**
 ```bash
-git log --oneline <origin/master>..<remote/master> --left-right
+git log --oneline <origin/master>...<remote/master> --left-right
 ```
 
 **Εμφάνιση ποιος άλλαξε τι και πότε:**
@@ -316,7 +316,7 @@ git reflog show
 
 **Διαγραφή αρχείου αναφοράς:**
 ```bash
-git reflog delete
+git reflog delete HEAD@{1}
 ```
 
 ---

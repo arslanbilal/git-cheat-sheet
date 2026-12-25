@@ -299,7 +299,7 @@ git log -p <file>
 
 **Compare branches:**
 ```bash
-git log --oneline <origin/master>..<remote/master> --left-right
+git log --oneline <origin/master>...<remote/master> --left-right
 ```
 
 **Show who changed what and when:**
@@ -316,7 +316,7 @@ git reflog show
 
 **Delete reference log:**
 ```bash
-git reflog delete
+git reflog delete HEAD@{1}
 ```
 
 ---

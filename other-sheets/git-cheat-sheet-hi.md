@@ -299,7 +299,7 @@ git log -p <file>
 
 **ब्रांच की तुलना करें:**
 ```bash
-git log --oneline <origin/master>..<remote/master> --left-right
+git log --oneline <origin/master>...<remote/master> --left-right
 ```
 
 **किसने क्या और कब बदला दिखाएं:**
@@ -316,7 +316,7 @@ git reflog show
 
 **संदर्भ लॉग हटाएं:**
 ```bash
-git reflog delete
+git reflog delete HEAD@{1}
 ```
 
 ---

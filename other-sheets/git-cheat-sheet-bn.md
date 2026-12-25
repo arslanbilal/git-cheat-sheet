@@ -299,7 +299,7 @@ git log -p <file>
 
 **ব্রাঞ্চ তুলনা করুন:**
 ```bash
-git log --oneline <origin/master>..<remote/master> --left-right
+git log --oneline <origin/master>...<remote/master> --left-right
 ```
 
 **কে কখন কী পরিবর্তন করেছে দেখুন:**
@@ -316,7 +316,7 @@ git reflog show
 
 **রেফারেন্স লগ মুছুন:**
 ```bash
-git reflog delete
+git reflog delete HEAD@{1}
 ```
 
 ---

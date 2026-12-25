@@ -299,7 +299,7 @@ git log -p <file>
 
 **مقارنة الفروع:**
 ```bash
-git log --oneline <origin/master>..<remote/master> --left-right
+git log --oneline <origin/master>...<remote/master> --left-right
 ```
 
 **عرض من غيّر ماذا ومتى:**
@@ -316,7 +316,7 @@ git reflog show
 
 **حذف سجل المراجع:**
 ```bash
-git reflog delete
+git reflog delete HEAD@{1}
 ```
 
 ---

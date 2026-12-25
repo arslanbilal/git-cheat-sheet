@@ -300,7 +300,7 @@ git log -p <文件>
 
 **比较分支：**
 ```bash
-git log --oneline <origin/master>..<remote/master> --left-right
+git log --oneline <origin/master>...<remote/master> --left-right
 ```
 
 **显示谁何时更改了什么：**
@@ -317,7 +317,7 @@ git reflog show
 
 **删除引用日志：**
 ```bash
-git reflog delete
+git reflog delete HEAD@{1}
 ```
 
 ---

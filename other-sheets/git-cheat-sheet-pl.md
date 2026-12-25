@@ -299,7 +299,7 @@ git log -p <file>
 
 **Porównaj gałęzie:**
 ```bash
-git log --oneline <origin/master>..<remote/master> --left-right
+git log --oneline <origin/master>...<remote/master> --left-right
 ```
 
 **Pokaż kto, co i kiedy zmienił:**
@@ -316,7 +316,7 @@ git reflog show
 
 **Usuń log referencyjny:**
 ```bash
-git reflog delete
+git reflog delete HEAD@{1}
 ```
 
 ---

@@ -299,7 +299,7 @@ git log -p <file>
 
 **Dalları karşılaştır:**
 ```bash
-git log --oneline <origin/master>..<remote/master> --left-right
+git log --oneline <origin/master>...<remote/master> --left-right
 ```
 
 **Kim neyi ne zaman değiştirdi göster:**
@@ -316,7 +316,7 @@ git reflog show
 
 **Referans günlüğünü sil:**
 ```bash
-git reflog delete
+git reflog delete HEAD@{1}
 ```
 
 ---
